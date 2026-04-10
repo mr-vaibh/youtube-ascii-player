@@ -1,0 +1,4 @@
+yt-dlp
+opencv-python
+Pillow
+numpy
